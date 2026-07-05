@@ -1,0 +1,23 @@
+Data Analyst — BrightMetrics (Hybrid, Munich)
+
+About the role:
+BrightMetrics helps e-commerce brands understand their customers. We're hiring a
+Data Analyst to turn raw data into clear insights the business can act on.
+
+What you'll do:
+- Write SQL to pull and combine data from multiple sources
+- Clean, transform, and validate datasets for analysis
+- Build dashboards and reports that communicate trends to non-technical teams
+- Present findings and recommendations to stakeholders
+
+Requirements:
+- Strong SQL skills
+- Proficiency in Python for data analysis (pandas)
+- Experience building data visualizations and dashboards
+- Experience with ETL / data pipelines
+- Solid grounding in statistics
+- Ability to communicate insights clearly to non-technical audiences
+
+Nice to have:
+- Experience with a BI tool such as Tableau or Power BI
+- Familiarity with A/B testing

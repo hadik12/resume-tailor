@@ -1,0 +1,25 @@
+Junior Python Developer — CloudNimbus (Remote)
+
+About the role:
+We're a growing SaaS company looking for a Junior Python Developer to join our
+backend team. You'll build and maintain the APIs that power our product and work
+closely with senior engineers who will help you grow.
+
+What you'll do:
+- Develop and maintain RESTful APIs in Python (we use FastAPI)
+- Write clean, tested code and take part in code reviews
+- Work with a PostgreSQL database and write efficient queries
+- Help containerize and deploy services with Docker
+- Collaborate in an Agile team with two-week sprints
+
+Requirements:
+- 1+ years of experience writing Python
+- Familiarity with a web framework (FastAPI, Flask, or Django)
+- Understanding of REST API design
+- Experience with SQL databases
+- Comfortable with Git and unit testing
+- Experience with Docker
+
+Nice to have:
+- Exposure to AWS or another cloud provider
+- Experience setting up CI/CD pipelines
